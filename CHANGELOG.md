@@ -1,5 +1,30 @@
 # Changelog
 
+## [2.0.5](https://github.com/nabeken/aws-go-s3/compare/v2.0.4...v2.0.5) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#336](https://github.com/nabeken/aws-go-s3/issues/336)) ([3817d0d](https://github.com/nabeken/aws-go-s3/commit/3817d0dd08728fcc9a5b3274a9fbdbac3b6e02d0))
+* **deps:** update aws-sdk-go-v2 monorepo ([#339](https://github.com/nabeken/aws-go-s3/issues/339)) ([a68eecc](https://github.com/nabeken/aws-go-s3/commit/a68eecc72cf6d50758072039522d1e2f6908be06))
+* **deps:** update aws-sdk-go-v2 monorepo ([#342](https://github.com/nabeken/aws-go-s3/issues/342)) ([050fc96](https://github.com/nabeken/aws-go-s3/commit/050fc96dc9f1369efcea226e2b6868da908aca02))
+* **deps:** update aws-sdk-go-v2 monorepo ([#347](https://github.com/nabeken/aws-go-s3/issues/347)) ([87642a6](https://github.com/nabeken/aws-go-s3/commit/87642a62a84bf47b10959358ba37e29f7342287c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#351](https://github.com/nabeken/aws-go-s3/issues/351)) ([a9f5cc1](https://github.com/nabeken/aws-go-s3/commit/a9f5cc1aed012e024b170225c42dc0c99882e058))
+* **deps:** update aws-sdk-go-v2 monorepo ([#355](https://github.com/nabeken/aws-go-s3/issues/355)) ([e1b9078](https://github.com/nabeken/aws-go-s3/commit/e1b907858bc3c709c952275d59ea4ec10aba4fdb))
+* **deps:** update chrislusf/seaweedfs docker tag to v4.55 ([#334](https://github.com/nabeken/aws-go-s3/issues/334)) ([3071410](https://github.com/nabeken/aws-go-s3/commit/307141056712a1e1aec4dda8c0721f07181f1612))
+* **deps:** update chrislusf/seaweedfs docker tag to v4.56 ([#340](https://github.com/nabeken/aws-go-s3/issues/340)) ([f69cbed](https://github.com/nabeken/aws-go-s3/commit/f69cbedf1011428f082e99e72edc5561180c372a))
+* **deps:** update chrislusf/seaweedfs docker tag to v4.57 ([#343](https://github.com/nabeken/aws-go-s3/issues/343)) ([601f8b4](https://github.com/nabeken/aws-go-s3/commit/601f8b41cfe3887c40262042305607da776f322e))
+* **deps:** update chrislusf/seaweedfs docker tag to v4.58 ([#350](https://github.com/nabeken/aws-go-s3/issues/350)) ([2ace5db](https://github.com/nabeken/aws-go-s3/commit/2ace5dbf468da9ec8c6677cfe113941c2869bedd))
+* **deps:** update chrislusf/seaweedfs docker tag to v4.59 ([#354](https://github.com/nabeken/aws-go-s3/issues/354)) ([3724b6f](https://github.com/nabeken/aws-go-s3/commit/3724b6fdfb2cdddf859577050ad652ed7a970f5f))
+* **deps:** update github-actions ([#353](https://github.com/nabeken/aws-go-s3/issues/353)) ([8567d08](https://github.com/nabeken/aws-go-s3/commit/8567d0826def807b927222f882e35f97c42f949b))
+* **deps:** update go to v1.27.5 ([#345](https://github.com/nabeken/aws-go-s3/issues/345)) ([4dd778a](https://github.com/nabeken/aws-go-s3/commit/4dd778aa8d4d5900e2d412c10dc5b1913243dae0))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#344](https://github.com/nabeken/aws-go-s3/issues/344)) ([f4bc659](https://github.com/nabeken/aws-go-s3/commit/f4bc659dfa673e4d301c0a3f3c52333459910c14))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#349](https://github.com/nabeken/aws-go-s3/issues/349)) ([e0a5ab0](https://github.com/nabeken/aws-go-s3/commit/e0a5ab05977d240a410961a56d6dc296c3adfee4))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([#346](https://github.com/nabeken/aws-go-s3/issues/346)) ([9453613](https://github.com/nabeken/aws-go-s3/commit/9453613425f83c84ae2489ce24a0cdd6bd3a4f9d))
+* **deps:** update module github.com/aws/smithy-go to v1.28.11 ([#337](https://github.com/nabeken/aws-go-s3/issues/337)) ([50198ed](https://github.com/nabeken/aws-go-s3/commit/50198edc203e9c5d070d95db03bddfdcd08b2953))
+* **deps:** update module github.com/aws/smithy-go to v1.28.13 ([#341](https://github.com/nabeken/aws-go-s3/issues/341)) ([73f4a8c](https://github.com/nabeken/aws-go-s3/commit/73f4a8c4918057c67518818116ce6de42159a20f))
+* **deps:** update module github.com/aws/smithy-go to v1.30.0 ([#348](https://github.com/nabeken/aws-go-s3/issues/348)) ([aed90ec](https://github.com/nabeken/aws-go-s3/commit/aed90ecef6c95b6ab05f9ee160e8f490321e1e41))
+
 ## [2.0.4](https://github.com/nabeken/aws-go-s3/compare/v2.0.3...v2.0.4) (2026-11-21)
 
 
